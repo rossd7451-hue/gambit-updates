@@ -1,12 +1,4 @@
 {
-  "items": [
-    {
-      "id": "20270101-112242-1",
-      "title": "Update v1.3.4 in testing",
-      "text": "The next update (v1.3.4) is in testing. Brilliant tries now work at any Elo and in every speed, including 1 Min Blitz. You can go back to the last build and then go forward to the update again with the new Go forward button. Also in this update: update history, UPDATE READY badge, hourly early update checks, Draw board box, arrow opacity, and a light theme.",
-      "status": "In testing",
-      "date": "2027-01-01"
-    }
-  ],
+  "items": [],
   "updated": "2027-01-01"
 }
