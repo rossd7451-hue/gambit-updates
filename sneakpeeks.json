@@ -1,12 +1,4 @@
 {
-  "items": [
-    {
-      "id": "20270101-174559-1",
-      "title": "Update v1.6.8 in testing",
-      "text": "Grind next games: on a World Chess game end it clicks the Next game button at the bottom left, then waits for the board to reset to the normal starting position. It clicks no other button while it waits.",
-      "status": "In testing",
-      "date": "2027-01-01"
-    }
-  ],
+  "items": [],
   "updated": "2027-01-01"
 }
