@@ -1,12 +1,4 @@
 {
-  "items": [
-    {
-      "id": "20270101-163624-1",
-      "title": "Update v1.6.4 in testing",
-      "text": "New Auto speed (product key): Gambit reads the game clock from the chess page and picks Standard, Bullet or 1 Min Blitz by itself. 60 s or less picks 1 Min Blitz, 5 minutes or less picks Bullet, more picks Standard.",
-      "status": "In testing",
-      "date": "2027-01-01"
-    }
-  ],
+  "items": [],
   "updated": "2027-01-01"
 }
