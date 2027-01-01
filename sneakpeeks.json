@@ -1,12 +1,4 @@
 {
-  "items": [
-    {
-      "id": "20270101-144624-1",
-      "title": "Update v1.5.2 in testing",
-      "text": "Live now tab now counts anyone using Gambit: free users with no key, customers, staff and developer.",
-      "status": "In testing",
-      "date": "2027-01-01"
-    }
-  ],
+  "items": [],
   "updated": "2027-01-01"
 }
