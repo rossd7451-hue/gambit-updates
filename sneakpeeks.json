@@ -1,12 +1,4 @@
 {
-  "items": [
-    {
-      "id": "20270101-212952-1",
-      "title": "Update v1.6.9 in testing",
-      "text": "Ban a buyer's key and their Buyers role goes too (temporary bans give it back when the ban ends). New private #stripe-purchases channel pings you when someone pays on Stripe.",
-      "status": "In testing",
-      "date": "2027-01-01"
-    }
-  ],
-  "updated": "2027-01-01"
+  "items": [],
+  "updated": "2027-01-02"
 }
