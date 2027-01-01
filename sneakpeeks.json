@@ -1,12 +1,4 @@
 {
-  "items": [
-    {
-      "id": "20270101-161828-1",
-      "title": "Update v1.6.3 in testing",
-      "text": "Free version: Bullet and 1 Min Blitz speeds now need a product key; Standard stays free. A product key also adds 5 extra arrow colours, 2 extra arrow sizes and new Settings profiles.",
-      "status": "In testing",
-      "date": "2027-01-01"
-    }
-  ],
+  "items": [],
   "updated": "2027-01-01"
 }
