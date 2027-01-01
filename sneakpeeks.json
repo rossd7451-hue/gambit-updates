@@ -1,4 +1,12 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "20270102-010323-1",
+      "title": "Update v1.8.1 in testing",
+      "text": "Gambit Bot now punishes staff members too: swearing or spam removes the Staff role and bans their linked staff key permanently. New Link Discord button on key rows.",
+      "status": "In testing",
+      "date": "2027-01-02"
+    }
+  ],
   "updated": "2027-01-02"
 }
