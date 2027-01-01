@@ -1,12 +1,4 @@
 {
-  "items": [
-    {
-      "id": "20270102-004222-1",
-      "title": "Update v1.8.0 in testing",
-      "text": "Discord moderation now has strikes, a spam guard and DMs, plus a #welcome message with the Member role for new members. Stripe refunds now ban the matching key by itself. New dashboard OFFERS & DISCOUNTS box makes discount and free trial codes.",
-      "status": "In testing",
-      "date": "2027-01-02"
-    }
-  ],
+  "items": [],
   "updated": "2027-01-02"
 }
