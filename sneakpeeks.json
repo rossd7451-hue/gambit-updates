@@ -1,4 +1,12 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "20270101-155509-1",
+      "title": "Update v1.6.2 in testing",
+      "text": "Grind next games now works on World Chess (worldchess.com): it reads the result window, starts the next game from Rematch, New game, New Opponent, Start game or Play, and page scans no longer stall on big browser pages.",
+      "status": "In testing",
+      "date": "2027-01-01"
+    }
+  ],
   "updated": "2027-01-01"
 }
