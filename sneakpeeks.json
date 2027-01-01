@@ -1,4 +1,12 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "20270102-042720-1",
+      "title": "Update v1.10.0 in testing",
+      "text": "Ban refunds: when you ban a key forever in the seller dashboard, Gambit sends a full Stripe refund for the buyer's payment (matched by the buyer's email saved on the key). Temporary bans do not refund. The Stripe restricted key needs Charges: Read and Refunds: Write.",
+      "status": "In testing",
+      "date": "2027-01-02"
+    }
+  ],
   "updated": "2027-01-02"
 }
