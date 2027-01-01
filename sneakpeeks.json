@@ -1,4 +1,12 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "20270102-000859-1",
+      "title": "Update v1.7.0 in testing",
+      "text": "Update v1.7.0 in testing: Gambit Bot now watches the Discord chat for bad words (1 hour or 1 day timeouts, instant ban for slurs) and times out or bans linked product keys.",
+      "status": "In testing",
+      "date": "2027-01-02"
+    }
+  ],
   "updated": "2027-01-02"
 }
