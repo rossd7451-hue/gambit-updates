@@ -1,4 +1,12 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "20270101-143517-1",
+      "title": "Update v1.5.1 in testing",
+      "text": "Live now tab in the dashboard (staff and developer keys): see who is using Gambit right now and for how long. Staff keys can now be banned too.",
+      "status": "In testing",
+      "date": "2027-01-01"
+    }
+  ],
   "updated": "2027-01-01"
 }
