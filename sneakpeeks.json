@@ -1,4 +1,12 @@
 {
-  "items": [],
-  "updated": "2026-12-31"
+  "items": [
+    {
+      "id": "20270101-104503-1",
+      "title": "Update v1.3.1 in testing",
+      "text": "The next update (v1.3.1) is in testing. Brilliant tries now work at any Elo and in every speed, including 1 Min Blitz. Also in this update: update history in the Updates tab, a Go back button for early builds, an UPDATE READY badge, hourly early update checks, Draw board box, arrow opacity, and a light theme.",
+      "status": "In testing",
+      "date": "2027-01-01"
+    }
+  ],
+  "updated": "2027-01-01"
 }
