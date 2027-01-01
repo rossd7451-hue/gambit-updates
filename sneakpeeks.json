@@ -1,4 +1,12 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "20270101-150159-1",
+      "title": "Update v1.6.0 in testing",
+      "text": "Board detection, move detection, side-to-move badge and a fresh window look are in build v1.6.0.",
+      "status": "In testing",
+      "date": "2027-01-01"
+    }
+  ],
   "updated": "2027-01-01"
 }
