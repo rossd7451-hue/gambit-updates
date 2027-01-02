@@ -1,12 +1,4 @@
 {
-  "items": [
-    {
-      "id": "20270102-050946-1",
-      "title": "Update v1.10.1 in testing",
-      "text": "Ban refunds: when you ban a key forever in the seller dashboard, Gambit sends a full Stripe refund only when one paid Stripe payment matches the buyer's email saved on the key. It never matches by buyer name. With no buyer email, no match, or more than one match, nothing is refunded and the dashboard tells you to refund by hand in Stripe. Temporary bans do not refund. The Stripe restricted key needs Charges: Read and Refunds: Write. Discount code making is fixed for the current Stripe API.",
-      "status": "In testing",
-      "date": "2027-01-02"
-    }
-  ],
+  "items": [],
   "updated": "2027-01-02"
 }
