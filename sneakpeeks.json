@@ -1,4 +1,12 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "20270102-140149-1",
+      "title": "Update v1.10.2 in testing",
+      "text": "Discount codes in the seller dashboard now explain the real limit at checkout: Stripe says 'This code is invalid' when a discount leaves less than A$0.50 to pay, which is Stripe's smallest card charge. The Gambit key costs A$0.50, so percent-off and dollars-off codes cannot work at that price; a Free trial (100% off) code makes the order free and works. Bad codes are stopped when you make them.",
+      "status": "In testing",
+      "date": "2027-01-02"
+    }
+  ],
   "updated": "2027-01-02"
 }
