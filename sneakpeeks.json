@@ -1,12 +1,4 @@
 {
-  "items": [
-    {
-      "id": "20270102-142536-1",
-      "title": "Update v1.11.0 in testing",
-      "text": "Grind Elo progress: while Grind runs, Gambit reads your Elo on chess.com, lichess, worldchess.com or another site and posts a progress card in the private channel elo-gains. The card shows Start Elo, time, games, Elo gained, Elo per hour, Elo in 1 hour, the site, tournaments or normal matches (games and Elo gained for each) and a chart. It updates every 30 s.",
-      "status": "In testing",
-      "date": "2027-01-02"
-    }
-  ],
+  "items": [],
   "updated": "2027-01-02"
 }
