@@ -1,12 +1,4 @@
 {
-  "items": [
-    {
-      "id": "20270102-140742-1",
-      "title": "Update v1.10.3 in testing",
-      "text": "Discounting is removed from the seller dashboard. The box is now FREE KEY CODES and makes only 100% off Stripe codes: a buyer who uses a code pays 0.00 AUD and still gets a key. Set how many people can use a code and when it ends, and turn codes off. Percent-off and dollars-off codes are gone because the Gambit key costs A$0.50, which is Stripe's smallest card charge.",
-      "status": "In testing",
-      "date": "2027-01-02"
-    }
-  ],
+  "items": [],
   "updated": "2027-01-02"
 }
